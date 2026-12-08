@@ -1,10 +1,14 @@
+import { initOpenNextCloudflareForDev } from "@opennextjs/cloudflare";
+
+initOpenNextCloudflareForDev();
+
 /** @type {import('next').NextConfig} */
 const nextConfig = {
+  output: "standalone",
   reactStrictMode: true,
   poweredByHeader: false,
   images: {
-    formats: ["image/avif", "image/webp"],
-    minimumCacheTTL: 3600,
+    unoptimized: true,
     remotePatterns: [
       {
         protocol: "https",
@@ -14,6 +18,11 @@ const nextConfig = {
   },
   async redirects() {
     return [
+      {
+        source: "/og",
+        destination: "/og.png",
+        permanent: true,
+      },
       {
         source: "/components/radial-gradient-animate-card",
         destination: "/components/radial-gradient-card",

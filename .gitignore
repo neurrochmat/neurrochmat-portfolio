@@ -38,5 +38,10 @@ project-card-*.png
 reference-*.html
 reference-assets/
 
+# Cloudflare / OpenNext build artifacts
+.open-next
+.wrangler
+.dev.vars*
+
 .env*
 !.env.example

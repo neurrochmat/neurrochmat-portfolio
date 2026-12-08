@@ -30,7 +30,7 @@ export const metadata: Metadata = {
     url: `${siteUrl}/projects`,
     images: [
       {
-        url: "/og",
+        url: "/og.png",
         width: 1200,
         height: 630,
         alt: "Selected engineering projects by Nur Rahmat Hidayat",
@@ -42,7 +42,7 @@ export const metadata: Metadata = {
     title: `Projects | ${author.name}`,
     description:
       "Full-stack web apps, Kubernetes ERP migrations, applied AI, and embedded IoT engineering case studies.",
-    images: ["/og"],
+    images: ["/og.png"],
   },
 };
 

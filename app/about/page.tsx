@@ -34,7 +34,7 @@ export const metadata: Metadata = {
     url: `${siteUrl}/about`,
     images: [
       {
-        url: "/og",
+        url: "/og.png",
         width: 1200,
         height: 630,
         alt: "About me — Nur Rahmat Hidayat",
@@ -46,7 +46,7 @@ export const metadata: Metadata = {
     title: "About Me | Nur Rahmat Hidayat",
     description:
       "My background, Cum Laude degree at Politeknik Negeri Semarang, engineering principles, and ERP/Kubernetes & full stack experience.",
-    images: ["/og"],
+    images: ["/og.png"],
   },
 };
 

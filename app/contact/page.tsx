@@ -18,7 +18,7 @@ export const metadata: Metadata = {
     url: `${siteUrl}/contact`,
     images: [
       {
-        url: "/og",
+        url: "/og.png",
         width: 1200,
         height: 630,
         alt: "Contact me — Nur Rahmat Hidayat",
@@ -29,7 +29,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Contact Me | Nur Rahmat Hidayat",
     description: "Send a note about hiring, ERP/cloud architecture, or arranging a call.",
-    images: ["/og"],
+    images: ["/og.png"],
   },
 };
 

@@ -32,7 +32,7 @@ export const metadata: Metadata = {
     url: `${siteUrl}/experience`,
     images: [
       {
-        url: "/og",
+        url: "/og.png",
         width: 1200,
         height: 630,
         alt: "Experience & Credentials — Nur Rahmat Hidayat",
@@ -44,7 +44,7 @@ export const metadata: Metadata = {
     title: "Experience & Credentials | Nur Rahmat Hidayat",
     description:
       "My work across enterprise ERP & Kubernetes, full-stack web & mobile apps, automation, and verified technical credentials.",
-    images: ["/og"],
+    images: ["/og.png"],
   },
 };
 

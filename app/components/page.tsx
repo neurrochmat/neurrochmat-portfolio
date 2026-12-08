@@ -33,7 +33,7 @@ export const metadata: Metadata = {
     url: `${siteUrl}/components`,
     images: [
       {
-        url: "/og",
+        url: "/og.png",
         width: 1200,
         height: 630,
         alt: "Interactive React components by Nur Rahmat Hidayat",
@@ -45,7 +45,7 @@ export const metadata: Metadata = {
     title: "React Components | Nur Rahmat Hidayat",
     description:
       "Animated React components with interactive screen-size previews and copy-paste code.",
-    images: ["/og"],
+    images: ["/og.png"],
   },
 };
 

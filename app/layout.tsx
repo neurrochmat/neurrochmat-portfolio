@@ -83,7 +83,7 @@ export const metadata: Metadata = {
     description: metaDescription,
     images: [
       {
-        url: "/og",
+        url: "/og.png",
         width: 1200,
         height: 630,
         alt: "Nur Rahmat Hidayat — Full Stack & Systems Engineer",
@@ -94,7 +94,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Nur Rahmat Hidayat | Full Stack & Systems Engineer",
     description: metaDescription,
-    images: ["/og"],
+    images: ["/og.png"],
   },
   robots: {
     index: true,
