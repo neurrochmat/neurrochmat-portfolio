@@ -109,10 +109,10 @@ export const metadata: Metadata = {
   },
   icons: {
     icon: [
-      { url: "/favicon.ico", sizes: "32x32" },
-      { url: "/favicon.svg", type: "image/svg+xml" },
+      { url: "/favicon.svg?v=2", type: "image/svg+xml" },
+      { url: "/favicon.ico?v=2", sizes: "32x32" },
     ],
-    apple: "/favicon.svg",
+    apple: "/favicon.svg?v=2",
   },
   verification: {
     google: process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION || undefined,
@@ -136,9 +136,9 @@ export default function RootLayout({
       className={`overflow-x-clip ${inter.variable} ${handjet.variable} ${mono.variable} ${hand.variable}`}
     >
       <head>
-        <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
-        <link rel="alternate icon" href="/favicon.ico" />
-        <link rel="apple-touch-icon" href="/favicon.svg" />
+        <link rel="icon" href="/favicon.svg?v=2" type="image/svg+xml" />
+        <link rel="alternate icon" href="/favicon.ico?v=2" />
+        <link rel="apple-touch-icon" href="/favicon.svg?v=2" />
       </head>
       <body className="ca-grid relative min-h-screen text-[var(--ca-ink)] antialiased overflow-x-clip">
         {/* Tactile noise grain overlay */}
